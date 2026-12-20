@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">المساعد البصري</string>
+    <string name="app_subtitle">تحليل فوري للشاشة وتحديد الإجابات الصحيحة فوق التطبيقات</string>
+
+    <string name="permissions_section_title">الصلاحيات المطلوبة</string>
+
+    <string name="perm_overlay_title">الظهور فوق التطبيقات الأخرى</string>
+    <string name="perm_overlay_desc">لعرض النقاط الخضراء فوق المتصفحات والتطبيقات</string>
+
+    <string name="perm_notifications_title">إشعارات التشغيل في الخلفية</string>
+    <string name="perm_notifications_desc">لإظهار حالة الخدمة وزر الإيقاف السريع</string>
+
+    <string name="perm_projection_title">التصوير الحي للشاشة في الخلفية</string>
+    <string name="perm_projection_desc">يُطلب تلقائياً عند الضغط على ابدأ التسجيل</string>
+
+    <string name="status_granted">مفعّلة</string>
+    <string name="status_required">يتطلب تفعيل</string>
+    <string name="status_auto_request">تلقائي عند البدء</string>
+    <string name="status_active">نشط الآن</string>
+
+    <string name="action_enable">تفعيل</string>
+    <string name="action_start_recording">ابدأ التسجيل</string>
+    <string name="action_stop_recording">إيقاف التسجيل</string>
+    <string name="action_stop_short">إيقاف</string>
+
+    <string name="service_state_idle">الخدمة متوقفة وجاهزة للتشغيل</string>
+    <string name="service_state_running">المساعد البصري يعمل في الخلفية الآن</string>
+    <string name="service_state_analyzing">جارٍ فحص الشاشة وتحديث الإشارات…</string>
+    <string name="service_targets_found">تم تحديد %1$d إجابة على الشاشة</string>
+
+    <string name="notification_channel_name">خدمة المساعد البصري</string>
+    <string name="notification_channel_desc">إشعار دائم أثناء تحليل الشاشة في الخلفية</string>
+    <string name="notification_title">المساعد البصري يعمل</string>
+    <string name="notification_text">يتم تحليل الشاشة في الخلفية وتحديد الإجابات تلقائياً</string>
+
+    <string name="msg_overlay_required_first">يرجى تفعيل صلاحية الظهور فوق التطبيقات أولاً</string>
+    <string name="msg_notifications_required_first">يرجى السماح بالإشعارات لاستمرار الخدمة في الخلفية</string>
+    <string name="msg_projection_cancelled">تم إلغاء إذن تصوير الشاشة</string>
+
+    <string name="about_developer_link">عن المطور</string>
+    <string name="about_developer_back">رجوع</string>
+    <string name="developer_name">علي حسن</string>
+    <string name="developer_tagline">دماغ رايقة، كود نضيف، ولمسة بسيطة بتعمل الفرق ✨</string>
+    <string name="developer_age_label">العمر</string>
+    <string name="developer_age_value">١٦ سنة</string>
+    <string name="developer_grade_label">الصف</string>
+    <string name="developer_grade_value">٢ بكالوريا</string>
+    <string name="developer_school_label">المدرسة</string>
+    <string name="developer_school_value">طالب في مدرسة د. إيهاب إسماعيل</string>
+    <string name="developer_facebook_label">حساب فيسبوك</string>
+    <string name="developer_tiktok_label">حساب تيك توك</string>
+    <string name="developer_tiktok_handle">tiktok.com/@user4591771145052</string>
+    <string name="msg_cannot_open_link">تعذر فتح الرابط على هذا الجهاز</string>
+</resources>

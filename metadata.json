@@ -1,0 +1,6 @@
+{
+  "name": "المساعد البصري",
+  "description": "مساعد بصري ذكي لتحليل الشاشة وتحديد الإجابات الصحيحة تلقائياً فوق التطبيقات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
